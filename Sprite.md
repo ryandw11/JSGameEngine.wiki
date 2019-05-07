@@ -1,0 +1,1 @@
+Sprites are very useful Canvas Objects. They are represented by an image.
